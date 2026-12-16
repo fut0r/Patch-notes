@@ -17,7 +17,7 @@ favicon.svg
 ```
 
 The static pages use local Bootstrap 3.4.1 and jQuery assets. No build step is required.
-The text remains readable without JavaScript. The 1.5 entry is a draft for review.
+The text remains readable without JavaScript.
 
 ## Deploying
 
